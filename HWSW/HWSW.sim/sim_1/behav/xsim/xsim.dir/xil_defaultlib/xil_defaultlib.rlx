@@ -1,0 +1,19 @@
+0.6
+2018.3
+Dec  7 2018
+00:33:28
+D:/Kho_Luu_Tru/Project_CV/HWSW/HWSW.sim/sim_1/behav/xsim/glbl.v,1544155481,verilog,,,,glbl,,,,,,,,
+D:/Kho_Luu_Tru/Project_CV/HWSW/HWSW.srcs/sim_1/new/TBTOP.v,1782743095,verilog,,,,TBTOP,,,,,,,,
+D:/Kho_Luu_Tru/Project_CV/HWSW/HWSW.srcs/sim_1/new/tb_cpu_only_dct_nomarker_metrics.v,1782630500,verilog,,,,tb_cpu_only_dct_nomarker_metrics,,,,,,,,
+D:/Kho_Luu_Tru/Project_CV/HWSW/HWSW.srcs/sim_1/new/tb_simpleuart_receiving.v,1782720414,verilog,,,,tb_simpleuart_receiving,,,,,,,,
+D:/Kho_Luu_Tru/Project_CV/HWSW/HWSW.srcs/sim_1/new/tb_simpleuart_transmitting.v,1782720490,verilog,,,,tb_simpleuart_transmitting,,,,,,,,
+D:/Kho_Luu_Tru/Project_CV/HWSW/HWSW.srcs/sim_1/new/tb_soc_dct_metrics.v,1782631515,verilog,,,,tb_soc_dct_metrics,,,,,,,,
+D:/Kho_Luu_Tru/Project_CV/HWSW/HWSW.srcs/sim_1/new/tb_wb_dct_wrapper.v,1782625653,verilog,,,,tb_wb_dct_wrapper,,,,,,,,
+D:/Kho_Luu_Tru/Project_CV/HWSW/HWSW.srcs/sim_1/new/tb_wb_interconnect_CPUtoDCT.v,1782730484,verilog,,,,tb_wb_interconnect_CPUtoDCT,,,,,,,,
+D:/Kho_Luu_Tru/Project_CV/HWSW/HWSW.srcs/sim_1/new/tb_wb_interconnect_CPUtoSRAM.v,1782730466,verilog,,,,tb_wb_interconnect_CPUtoSRAM,,,,,,,,
+D:/Kho_Luu_Tru/Project_CV/HWSW/HWSW.srcs/sim_1/new/tb_wb_interconnect_CPUtoUART.v,1782730501,verilog,,,,tb_wb_interconnect_CPUtoUART,,,,,,,,
+D:/Kho_Luu_Tru/Project_CV/HWSW/HWSW.srcs/sim_1/new/tb_wb_interconnect_CPUtoUNMAPPED.v,1782730524,verilog,,,,tb_wb_interconnect_CPUtoUNMAPPED,,,,,,,,
+D:/Kho_Luu_Tru/Project_CV/HWSW/HWSW.srcs/sim_1/new/tb_wb_sram.v,1782720366,verilog,,,,tb_wb_sram,,,,,,,,
+D:/Kho_Luu_Tru/Project_CV/HWSW/HWSW.srcs/sources_1/ip/dct_ap_fadd_2_full_dsp_32/sim/dct_ap_fadd_2_full_dsp_32.vhd,1782624860,vhdl,,,,dct_ap_fadd_2_full_dsp_32,,,,,,,,
+D:/Kho_Luu_Tru/Project_CV/HWSW/HWSW.srcs/sources_1/ip/dct_ap_fmul_1_max_dsp_32/sim/dct_ap_fmul_1_max_dsp_32.vhd,1782624877,vhdl,,,,dct_ap_fmul_1_max_dsp_32,,,,,,,,
+D:/Kho_Luu_Tru/Project_CV/HWSW/HWSW.srcs/sources_1/new/soc_top.v,1782634937,verilog,,D:/Kho_Luu_Tru/Project_CV/HWSW/HWSW.srcs/sim_1/new/TBTOP.v,,dct;dct_C;dct_C_rom;dct_fadd_32ns_32ns_32_4_full_dsp_1;dct_fmul_32ns_32ns_32_3_max_dsp_1;dct_temp;dct_temp_ram;picorv32;picorv32_pcpi_div;picorv32_pcpi_fast_mul;picorv32_pcpi_mul;picorv32_regs;picorv32_wb;picorv32_wb_adapter;simpleuart;soc_top;wb_dct_wrapper;wb_interconnect;wb_sram;wb_uart,,,,,,,,

@@ -1,0 +1,19 @@
+#-----------------------------------------------------------
+# xsim v2019.1 (64-bit)
+# SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+# IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+# Start of session at: Mon Jun 29 17:05:39 2026
+# Process ID: 1652
+# Current directory: C:/Users/hjkjk/OneDrive/Desktop/DCTDemo/solution4/sim/verilog
+# Command line: xsim.exe -source {xsim.dir/dct/xsim_script.tcl}
+# Log file: C:/Users/hjkjk/OneDrive/Desktop/DCTDemo/solution4/sim/verilog/xsim.log
+# Journal file: C:/Users/hjkjk/OneDrive/Desktop/DCTDemo/solution4/sim/verilog\xsim.jou
+#-----------------------------------------------------------
+start_gui
+source xsim.dir/dct/xsim_script.tcl
+open_wave_config dct_dataflow_ana.wcfg
+source dct.tcl
+open_wave_config {C:/Users/hjkjk/AppData/Roaming/Xilinx/Vivado/HLS/solution4/sim/verilog/dct.wcfg}
+current_wave_config {dct.wcfg}
+add_wave {{/apatb_dct_top/AESL_inst_dct/temp_we0}} {{/apatb_dct_top/AESL_inst_dct/temp_d0}} {{/apatb_dct_top/AESL_inst_dct/temp_q0}} 
+close_sim

@@ -1,0 +1,7 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../HWSW.srcs/sources_1/ip/dct_ap_fmul_1_max_dsp_32/sim/dct_ap_fmul_1_max_dsp_32.vhd" \
+"../../../../HWSW.srcs/sources_1/ip/dct_ap_fadd_2_full_dsp_32/sim/dct_ap_fadd_2_full_dsp_32.vhd" \
+
+# Do not sort compile order
+nosort

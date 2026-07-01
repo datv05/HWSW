@@ -1,0 +1,10 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../HWSW.srcs/sources_1/new/soc_top.v" \
+"../../../../HWSW.srcs/sim_1/new/tb_wb_interconnect_CPUtoDCT.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

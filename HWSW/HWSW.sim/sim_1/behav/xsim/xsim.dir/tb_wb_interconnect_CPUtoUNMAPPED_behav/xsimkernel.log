@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_wb_interconnect_CPUtoUNMAPPED_behav/xsimk.exe -simmode gui -wdb tb_wb_interconnect_CPUtoUNMAPPED_behav.wdb -simrunnum 0 -socket 55881
+Design successfully loaded
+Design Loading Memory Usage: 6024 KB (Peak: 6024 KB)
+Design Loading CPU Usage: 0 ms
+Simulation completed
+Simulation Memory Usage: 6624 KB (Peak: 6624 KB)
+Simulation CPU Usage: 0 ms

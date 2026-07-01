@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_wb_interconnect_CPUtoUART_behav/xsimk.exe -simmode gui -wdb tb_wb_interconnect_CPUtoUART_behav.wdb -simrunnum 0 -socket 55874
+Design successfully loaded
+Design Loading Memory Usage: 6056 KB (Peak: 6056 KB)
+Design Loading CPU Usage: 15 ms
+Simulation completed
+Simulation Memory Usage: 6656 KB (Peak: 6656 KB)
+Simulation CPU Usage: 15 ms

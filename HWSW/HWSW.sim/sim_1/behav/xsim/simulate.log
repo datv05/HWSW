@@ -1,0 +1,264 @@
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+Warning: OPMODE Input Warning : The OPMODE 0110X0X with CARRYINSEL  000 to DSP48E1 instance is invalid.
+Time: 100010 ps  Iteration: 0  Process: /TBTOP/uut/DCT_WRAPPER/DCT_Accelerator/dct_fadd_32ns_32ns_32_4_full_dsp_1_U8/dct_ap_fadd_2_full_dsp_32_u/U0/i_synth/addsub_op/ADDSUB/speed_op/dsp/OP/dsp48e1_body/ALIGN_ADD/DSP2/DSP/prcs_opmode_drc  File: C:\Xilinx\Vivado\2018.3\data/vhdl/src/unisims/primitive/DSP48E1.vhd
+Warning: OPMODE Input Warning : The OPMODE 0110X0X with CARRYINSEL  000 to DSP48E1 instance is invalid.
+Time: 100010 ps  Iteration: 0  Process: /TBTOP/uut/DCT_WRAPPER/DCT_Accelerator/dct_fadd_32ns_32ns_32_4_full_dsp_1_U7/dct_ap_fadd_2_full_dsp_32_u/U0/i_synth/addsub_op/ADDSUB/speed_op/dsp/OP/dsp48e1_body/ALIGN_ADD/DSP2/DSP/prcs_opmode_drc  File: C:\Xilinx\Vivado\2018.3\data/vhdl/src/unisims/primitive/DSP48E1.vhd
+Warning: OPMODE Input Warning : The OPMODE 0110X0X with CARRYINSEL  000 to DSP48E1 instance is invalid.
+Time: 100010 ps  Iteration: 0  Process: /TBTOP/uut/DCT_WRAPPER/DCT_Accelerator/dct_fadd_32ns_32ns_32_4_full_dsp_1_U6/dct_ap_fadd_2_full_dsp_32_u/U0/i_synth/addsub_op/ADDSUB/speed_op/dsp/OP/dsp48e1_body/ALIGN_ADD/DSP2/DSP/prcs_opmode_drc  File: C:\Xilinx\Vivado\2018.3\data/vhdl/src/unisims/primitive/DSP48E1.vhd
+Warning: OPMODE Input Warning : The OPMODE 0110X0X with CARRYINSEL  000 to DSP48E1 instance is invalid.
+Time: 100010 ps  Iteration: 0  Process: /TBTOP/uut/DCT_WRAPPER/DCT_Accelerator/dct_fadd_32ns_32ns_32_4_full_dsp_1_U5/dct_ap_fadd_2_full_dsp_32_u/U0/i_synth/addsub_op/ADDSUB/speed_op/dsp/OP/dsp48e1_body/ALIGN_ADD/DSP2/DSP/prcs_opmode_drc  File: C:\Xilinx\Vivado\2018.3\data/vhdl/src/unisims/primitive/DSP48E1.vhd
+Warning: OPMODE Input Warning : The OPMODE 0110X0X with CARRYINSEL  000 to DSP48E1 instance is invalid.
+Time: 100010 ps  Iteration: 0  Process: /TBTOP/uut/DCT_WRAPPER/DCT_Accelerator/dct_fadd_32ns_32ns_32_4_full_dsp_1_U4/dct_ap_fadd_2_full_dsp_32_u/U0/i_synth/addsub_op/ADDSUB/speed_op/dsp/OP/dsp48e1_body/ALIGN_ADD/DSP2/DSP/prcs_opmode_drc  File: C:\Xilinx\Vivado\2018.3\data/vhdl/src/unisims/primitive/DSP48E1.vhd
+Warning: OPMODE Input Warning : The OPMODE 0110X0X with CARRYINSEL  000 to DSP48E1 instance is invalid.
+Time: 100010 ps  Iteration: 0  Process: /TBTOP/uut/DCT_WRAPPER/DCT_Accelerator/dct_fadd_32ns_32ns_32_4_full_dsp_1_U3/dct_ap_fadd_2_full_dsp_32_u/U0/i_synth/addsub_op/ADDSUB/speed_op/dsp/OP/dsp48e1_body/ALIGN_ADD/DSP2/DSP/prcs_opmode_drc  File: C:\Xilinx\Vivado\2018.3\data/vhdl/src/unisims/primitive/DSP48E1.vhd
+Warning: OPMODE Input Warning : The OPMODE 0110X0X with CARRYINSEL  000 to DSP48E1 instance is invalid.
+Time: 100010 ps  Iteration: 0  Process: /TBTOP/uut/DCT_WRAPPER/DCT_Accelerator/dct_fadd_32ns_32ns_32_4_full_dsp_1_U2/dct_ap_fadd_2_full_dsp_32_u/U0/i_synth/addsub_op/ADDSUB/speed_op/dsp/OP/dsp48e1_body/ALIGN_ADD/DSP2/DSP/prcs_opmode_drc  File: C:\Xilinx\Vivado\2018.3\data/vhdl/src/unisims/primitive/DSP48E1.vhd
+Warning: OPMODE Input Warning : The OPMODE 0110X0X with CARRYINSEL  000 to DSP48E1 instance is invalid.
+Time: 100010 ps  Iteration: 0  Process: /TBTOP/uut/DCT_WRAPPER/DCT_Accelerator/dct_fadd_32ns_32ns_32_4_full_dsp_1_U8/dct_ap_fadd_2_full_dsp_32_u/U0/i_synth/addsub_op/ADDSUB/speed_op/dsp/OP/dsp48e1_body/ALIGN_ADD/DSP2/DSP/prcs_opmode_drc  File: C:\Xilinx\Vivado\2018.3\data/vhdl/src/unisims/primitive/DSP48E1.vhd
+Warning: OPMODE Input Warning : The OPMODE 0110X0X with CARRYINSEL  000 to DSP48E1 instance is invalid.
+Time: 100010 ps  Iteration: 0  Process: /TBTOP/uut/DCT_WRAPPER/DCT_Accelerator/dct_fadd_32ns_32ns_32_4_full_dsp_1_U7/dct_ap_fadd_2_full_dsp_32_u/U0/i_synth/addsub_op/ADDSUB/speed_op/dsp/OP/dsp48e1_body/ALIGN_ADD/DSP2/DSP/prcs_opmode_drc  File: C:\Xilinx\Vivado\2018.3\data/vhdl/src/unisims/primitive/DSP48E1.vhd
+Warning: OPMODE Input Warning : The OPMODE 0110X0X with CARRYINSEL  000 to DSP48E1 instance is invalid.
+Time: 100010 ps  Iteration: 0  Process: /TBTOP/uut/DCT_WRAPPER/DCT_Accelerator/dct_fadd_32ns_32ns_32_4_full_dsp_1_U6/dct_ap_fadd_2_full_dsp_32_u/U0/i_synth/addsub_op/ADDSUB/speed_op/dsp/OP/dsp48e1_body/ALIGN_ADD/DSP2/DSP/prcs_opmode_drc  File: C:\Xilinx\Vivado\2018.3\data/vhdl/src/unisims/primitive/DSP48E1.vhd
+Warning: OPMODE Input Warning : The OPMODE 0110X0X with CARRYINSEL  000 to DSP48E1 instance is invalid.
+Time: 100010 ps  Iteration: 0  Process: /TBTOP/uut/DCT_WRAPPER/DCT_Accelerator/dct_fadd_32ns_32ns_32_4_full_dsp_1_U5/dct_ap_fadd_2_full_dsp_32_u/U0/i_synth/addsub_op/ADDSUB/speed_op/dsp/OP/dsp48e1_body/ALIGN_ADD/DSP2/DSP/prcs_opmode_drc  File: C:\Xilinx\Vivado\2018.3\data/vhdl/src/unisims/primitive/DSP48E1.vhd
+Warning: OPMODE Input Warning : The OPMODE 0110X0X with CARRYINSEL  000 to DSP48E1 instance is invalid.
+Time: 100010 ps  Iteration: 0  Process: /TBTOP/uut/DCT_WRAPPER/DCT_Accelerator/dct_fadd_32ns_32ns_32_4_full_dsp_1_U4/dct_ap_fadd_2_full_dsp_32_u/U0/i_synth/addsub_op/ADDSUB/speed_op/dsp/OP/dsp48e1_body/ALIGN_ADD/DSP2/DSP/prcs_opmode_drc  File: C:\Xilinx\Vivado\2018.3\data/vhdl/src/unisims/primitive/DSP48E1.vhd
+Warning: OPMODE Input Warning : The OPMODE 0110X0X with CARRYINSEL  000 to DSP48E1 instance is invalid.
+Time: 100010 ps  Iteration: 0  Process: /TBTOP/uut/DCT_WRAPPER/DCT_Accelerator/dct_fadd_32ns_32ns_32_4_full_dsp_1_U3/dct_ap_fadd_2_full_dsp_32_u/U0/i_synth/addsub_op/ADDSUB/speed_op/dsp/OP/dsp48e1_body/ALIGN_ADD/DSP2/DSP/prcs_opmode_drc  File: C:\Xilinx\Vivado\2018.3\data/vhdl/src/unisims/primitive/DSP48E1.vhd
+Warning: OPMODE Input Warning : The OPMODE 0110X0X with CARRYINSEL  000 to DSP48E1 instance is invalid.
+Time: 100010 ps  Iteration: 0  Process: /TBTOP/uut/DCT_WRAPPER/DCT_Accelerator/dct_fadd_32ns_32ns_32_4_full_dsp_1_U2/dct_ap_fadd_2_full_dsp_32_u/U0/i_synth/addsub_op/ADDSUB/speed_op/dsp/OP/dsp48e1_body/ALIGN_ADD/DSP2/DSP/prcs_opmode_drc  File: C:\Xilinx\Vivado\2018.3\data/vhdl/src/unisims/primitive/DSP48E1.vhd
+[155170000] [TB] DCT started, input snapshot captured
+Warning: OPMODE Input Warning : The OPMODE 0110X0X with CARRYINSEL  000 to DSP48E1 instance is invalid.
+Time: 156670 ns  Iteration: 11  Process: /TBTOP/uut/DCT_WRAPPER/DCT_Accelerator/dct_fadd_32ns_32ns_32_4_full_dsp_1_U2/dct_ap_fadd_2_full_dsp_32_u/U0/i_synth/addsub_op/ADDSUB/speed_op/dsp/OP/dsp48e1_body/ALIGN_ADD/DSP2/DSP/prcs_opmode_drc  File: C:\Xilinx\Vivado\2018.3\data/vhdl/src/unisims/primitive/DSP48E1.vhd
+Warning: OPMODE Input Warning : The OPMODE 0110X0X with CARRYINSEL  000 to DSP48E1 instance is invalid.
+Time: 156750 ns  Iteration: 11  Process: /TBTOP/uut/DCT_WRAPPER/DCT_Accelerator/dct_fadd_32ns_32ns_32_4_full_dsp_1_U3/dct_ap_fadd_2_full_dsp_32_u/U0/i_synth/addsub_op/ADDSUB/speed_op/dsp/OP/dsp48e1_body/ALIGN_ADD/DSP2/DSP/prcs_opmode_drc  File: C:\Xilinx\Vivado\2018.3\data/vhdl/src/unisims/primitive/DSP48E1.vhd
+Warning: OPMODE Input Warning : The OPMODE 0110X0X with CARRYINSEL  000 to DSP48E1 instance is invalid.
+Time: 156830 ns  Iteration: 11  Process: /TBTOP/uut/DCT_WRAPPER/DCT_Accelerator/dct_fadd_32ns_32ns_32_4_full_dsp_1_U4/dct_ap_fadd_2_full_dsp_32_u/U0/i_synth/addsub_op/ADDSUB/speed_op/dsp/OP/dsp48e1_body/ALIGN_ADD/DSP2/DSP/prcs_opmode_drc  File: C:\Xilinx\Vivado\2018.3\data/vhdl/src/unisims/primitive/DSP48E1.vhd
+Warning: OPMODE Input Warning : The OPMODE 0110X0X with CARRYINSEL  000 to DSP48E1 instance is invalid.
+Time: 156910 ns  Iteration: 11  Process: /TBTOP/uut/DCT_WRAPPER/DCT_Accelerator/dct_fadd_32ns_32ns_32_4_full_dsp_1_U5/dct_ap_fadd_2_full_dsp_32_u/U0/i_synth/addsub_op/ADDSUB/speed_op/dsp/OP/dsp48e1_body/ALIGN_ADD/DSP2/DSP/prcs_opmode_drc  File: C:\Xilinx\Vivado\2018.3\data/vhdl/src/unisims/primitive/DSP48E1.vhd
+Warning: OPMODE Input Warning : The OPMODE 0110X0X with CARRYINSEL  000 to DSP48E1 instance is invalid.
+Time: 156990 ns  Iteration: 11  Process: /TBTOP/uut/DCT_WRAPPER/DCT_Accelerator/dct_fadd_32ns_32ns_32_4_full_dsp_1_U6/dct_ap_fadd_2_full_dsp_32_u/U0/i_synth/addsub_op/ADDSUB/speed_op/dsp/OP/dsp48e1_body/ALIGN_ADD/DSP2/DSP/prcs_opmode_drc  File: C:\Xilinx\Vivado\2018.3\data/vhdl/src/unisims/primitive/DSP48E1.vhd
+Warning: OPMODE Input Warning : The OPMODE 0110X0X with CARRYINSEL  000 to DSP48E1 instance is invalid.
+Time: 157070 ns  Iteration: 11  Process: /TBTOP/uut/DCT_WRAPPER/DCT_Accelerator/dct_fadd_32ns_32ns_32_4_full_dsp_1_U7/dct_ap_fadd_2_full_dsp_32_u/U0/i_synth/addsub_op/ADDSUB/speed_op/dsp/OP/dsp48e1_body/ALIGN_ADD/DSP2/DSP/prcs_opmode_drc  File: C:\Xilinx\Vivado\2018.3\data/vhdl/src/unisims/primitive/DSP48E1.vhd
+Warning: OPMODE Input Warning : The OPMODE 0110X0X with CARRYINSEL  000 to DSP48E1 instance is invalid.
+Time: 157150 ns  Iteration: 11  Process: /TBTOP/uut/DCT_WRAPPER/DCT_Accelerator/dct_fadd_32ns_32ns_32_4_full_dsp_1_U8/dct_ap_fadd_2_full_dsp_32_u/U0/i_synth/addsub_op/ADDSUB/speed_op/dsp/OP/dsp48e1_body/ALIGN_ADD/DSP2/DSP/prcs_opmode_drc  File: C:\Xilinx\Vivado\2018.3\data/vhdl/src/unisims/primitive/DSP48E1.vhd
+Warning: OPMODE Input Warning : The OPMODE 0110X0X with CARRYINSEL  000 to DSP48E1 instance is invalid.
+Time: 158710 ns  Iteration: 11  Process: /TBTOP/uut/DCT_WRAPPER/DCT_Accelerator/dct_fadd_32ns_32ns_32_4_full_dsp_1_U2/dct_ap_fadd_2_full_dsp_32_u/U0/i_synth/addsub_op/ADDSUB/speed_op/dsp/OP/dsp48e1_body/ALIGN_ADD/DSP2/DSP/prcs_opmode_drc  File: C:\Xilinx\Vivado\2018.3\data/vhdl/src/unisims/primitive/DSP48E1.vhd
+Warning: OPMODE Input Warning : The OPMODE 0110X0X with CARRYINSEL  000 to DSP48E1 instance is invalid.
+Time: 158790 ns  Iteration: 11  Process: /TBTOP/uut/DCT_WRAPPER/DCT_Accelerator/dct_fadd_32ns_32ns_32_4_full_dsp_1_U3/dct_ap_fadd_2_full_dsp_32_u/U0/i_synth/addsub_op/ADDSUB/speed_op/dsp/OP/dsp48e1_body/ALIGN_ADD/DSP2/DSP/prcs_opmode_drc  File: C:\Xilinx\Vivado\2018.3\data/vhdl/src/unisims/primitive/DSP48E1.vhd
+Warning: OPMODE Input Warning : The OPMODE 0110X0X with CARRYINSEL  000 to DSP48E1 instance is invalid.
+Time: 158870 ns  Iteration: 11  Process: /TBTOP/uut/DCT_WRAPPER/DCT_Accelerator/dct_fadd_32ns_32ns_32_4_full_dsp_1_U4/dct_ap_fadd_2_full_dsp_32_u/U0/i_synth/addsub_op/ADDSUB/speed_op/dsp/OP/dsp48e1_body/ALIGN_ADD/DSP2/DSP/prcs_opmode_drc  File: C:\Xilinx\Vivado\2018.3\data/vhdl/src/unisims/primitive/DSP48E1.vhd
+Warning: OPMODE Input Warning : The OPMODE 0110X0X with CARRYINSEL  000 to DSP48E1 instance is invalid.
+Time: 158950 ns  Iteration: 11  Process: /TBTOP/uut/DCT_WRAPPER/DCT_Accelerator/dct_fadd_32ns_32ns_32_4_full_dsp_1_U5/dct_ap_fadd_2_full_dsp_32_u/U0/i_synth/addsub_op/ADDSUB/speed_op/dsp/OP/dsp48e1_body/ALIGN_ADD/DSP2/DSP/prcs_opmode_drc  File: C:\Xilinx\Vivado\2018.3\data/vhdl/src/unisims/primitive/DSP48E1.vhd
+Warning: OPMODE Input Warning : The OPMODE 0110X0X with CARRYINSEL  000 to DSP48E1 instance is invalid.
+Time: 159030 ns  Iteration: 11  Process: /TBTOP/uut/DCT_WRAPPER/DCT_Accelerator/dct_fadd_32ns_32ns_32_4_full_dsp_1_U6/dct_ap_fadd_2_full_dsp_32_u/U0/i_synth/addsub_op/ADDSUB/speed_op/dsp/OP/dsp48e1_body/ALIGN_ADD/DSP2/DSP/prcs_opmode_drc  File: C:\Xilinx\Vivado\2018.3\data/vhdl/src/unisims/primitive/DSP48E1.vhd
+Warning: OPMODE Input Warning : The OPMODE 0110X0X with CARRYINSEL  000 to DSP48E1 instance is invalid.
+Time: 159110 ns  Iteration: 11  Process: /TBTOP/uut/DCT_WRAPPER/DCT_Accelerator/dct_fadd_32ns_32ns_32_4_full_dsp_1_U7/dct_ap_fadd_2_full_dsp_32_u/U0/i_synth/addsub_op/ADDSUB/speed_op/dsp/OP/dsp48e1_body/ALIGN_ADD/DSP2/DSP/prcs_opmode_drc  File: C:\Xilinx\Vivado\2018.3\data/vhdl/src/unisims/primitive/DSP48E1.vhd
+Warning: OPMODE Input Warning : The OPMODE 0110X0X with CARRYINSEL  000 to DSP48E1 instance is invalid.
+Time: 159190 ns  Iteration: 11  Process: /TBTOP/uut/DCT_WRAPPER/DCT_Accelerator/dct_fadd_32ns_32ns_32_4_full_dsp_1_U8/dct_ap_fadd_2_full_dsp_32_u/U0/i_synth/addsub_op/ADDSUB/speed_op/dsp/OP/dsp48e1_body/ALIGN_ADD/DSP2/DSP/prcs_opmode_drc  File: C:\Xilinx\Vivado\2018.3\data/vhdl/src/unisims/primitive/DSP48E1.vhd
+====================================================
+[313170000] [TB][PASS] UART printed 'A' -> DCT done
+====================================================
+====================================================
+[INPUT MATRIX SNAPSHOT]
+[IN 0,0] idx=00 hex=3f800000 float=1.000000
+[IN 0,1] idx=01 hex=40000000 float=2.000000
+[IN 0,2] idx=02 hex=40400000 float=3.000000
+[IN 0,3] idx=03 hex=40800000 float=4.000000
+[IN 0,4] idx=04 hex=40a00000 float=5.000000
+[IN 0,5] idx=05 hex=40c00000 float=6.000000
+[IN 0,6] idx=06 hex=40e00000 float=7.000000
+[IN 0,7] idx=07 hex=41000000 float=8.000000
+[IN 1,0] idx=08 hex=41100000 float=9.000000
+[IN 1,1] idx=09 hex=3f800000 float=1.000000
+[IN 1,2] idx=10 hex=40000000 float=2.000000
+[IN 1,3] idx=11 hex=40400000 float=3.000000
+[IN 1,4] idx=12 hex=40800000 float=4.000000
+[IN 1,5] idx=13 hex=40a00000 float=5.000000
+[IN 1,6] idx=14 hex=40c00000 float=6.000000
+[IN 1,7] idx=15 hex=40e00000 float=7.000000
+[IN 2,0] idx=16 hex=41000000 float=8.000000
+[IN 2,1] idx=17 hex=41100000 float=9.000000
+[IN 2,2] idx=18 hex=3f800000 float=1.000000
+[IN 2,3] idx=19 hex=40000000 float=2.000000
+[IN 2,4] idx=20 hex=40400000 float=3.000000
+[IN 2,5] idx=21 hex=40800000 float=4.000000
+[IN 2,6] idx=22 hex=40a00000 float=5.000000
+[IN 2,7] idx=23 hex=40c00000 float=6.000000
+[IN 3,0] idx=24 hex=40e00000 float=7.000000
+[IN 3,1] idx=25 hex=41000000 float=8.000000
+[IN 3,2] idx=26 hex=41100000 float=9.000000
+[IN 3,3] idx=27 hex=3f800000 float=1.000000
+[IN 3,4] idx=28 hex=40000000 float=2.000000
+[IN 3,5] idx=29 hex=40400000 float=3.000000
+[IN 3,6] idx=30 hex=40800000 float=4.000000
+[IN 3,7] idx=31 hex=40a00000 float=5.000000
+[IN 4,0] idx=32 hex=40c00000 float=6.000000
+[IN 4,1] idx=33 hex=40e00000 float=7.000000
+[IN 4,2] idx=34 hex=41000000 float=8.000000
+[IN 4,3] idx=35 hex=41100000 float=9.000000
+[IN 4,4] idx=36 hex=3f800000 float=1.000000
+[IN 4,5] idx=37 hex=40000000 float=2.000000
+[IN 4,6] idx=38 hex=40400000 float=3.000000
+[IN 4,7] idx=39 hex=40800000 float=4.000000
+[IN 5,0] idx=40 hex=40a00000 float=5.000000
+[IN 5,1] idx=41 hex=40c00000 float=6.000000
+[IN 5,2] idx=42 hex=40e00000 float=7.000000
+[IN 5,3] idx=43 hex=41000000 float=8.000000
+[IN 5,4] idx=44 hex=41100000 float=9.000000
+[IN 5,5] idx=45 hex=3f800000 float=1.000000
+[IN 5,6] idx=46 hex=40000000 float=2.000000
+[IN 5,7] idx=47 hex=40400000 float=3.000000
+[IN 6,0] idx=48 hex=40800000 float=4.000000
+[IN 6,1] idx=49 hex=40a00000 float=5.000000
+[IN 6,2] idx=50 hex=40c00000 float=6.000000
+[IN 6,3] idx=51 hex=40e00000 float=7.000000
+[IN 6,4] idx=52 hex=41000000 float=8.000000
+[IN 6,5] idx=53 hex=41100000 float=9.000000
+[IN 6,6] idx=54 hex=3f800000 float=1.000000
+[IN 6,7] idx=55 hex=40000000 float=2.000000
+[IN 7,0] idx=56 hex=40400000 float=3.000000
+[IN 7,1] idx=57 hex=40800000 float=4.000000
+[IN 7,2] idx=58 hex=40a00000 float=5.000000
+[IN 7,3] idx=59 hex=40c00000 float=6.000000
+[IN 7,4] idx=60 hex=40e00000 float=7.000000
+[IN 7,5] idx=61 hex=41000000 float=8.000000
+[IN 7,6] idx=62 hex=41100000 float=9.000000
+[IN 7,7] idx=63 hex=3f800000 float=1.000000
+====================================================
+====================================================
+[TEMP RAM] temp = C x input
+[TEMP 0,0] hex=417346dc float=15.204800
+[TEMP 0,1] hex=416d9e83 float=14.851199
+[TEMP 0,2] hex=4167f62b float=14.497600
+[TEMP 0,3] hex=41624dd3 float=14.144000
+[TEMP 0,4] hex=415ca57a float=13.790400
+[TEMP 0,5] hex=4156fd22 float=13.436800
+[TEMP 0,6] hex=415154c9 float=13.083200
+[TEMP 0,7] hex=414bac70 float=12.729599
+[TEMP 1,0] hex=4001d494 float=2.028600
+[TEMP 1,1] hex=bfdb39c3 float=-1.712700
+[TEMP 1,2] hex=c086d013 float=-4.212900
+[TEMP 1,3] hex=c0a2e48e float=-5.090400
+[TEMP 1,4] hex=c086d012 float=-4.212899
+[TEMP 1,5] hex=bfdb39c4 float=-1.712700
+[TEMP 1,6] hex=4001d494 float=2.028600
+[TEMP 1,7] hex=40ce2681 float=6.442200
+[TEMP 2,0] hex=c08506f6 float=-4.157100
+[TEMP 2,1] hex=c0bc1f20 float=-5.878799
+[TEMP 2,2] hex=c08506f6 float=-4.157100
+[TEMP 2,3] hex=00000000 float=0.000000
+[TEMP 2,4] hex=408506f6 float=4.157100
+[TEMP 2,5] hex=40bc1f21 float=5.878800
+[TEMP 2,6] hex=408506f5 float=4.157099
+[TEMP 2,7] hex=b3800000 float=-0.000000
+[TEMP 3,0] hex=c0445879 float=-3.067900
+[TEMP 3,1] hex=c00c2f82 float=-2.190400
+[TEMP 3,2] hex=400e48e7 float=2.223200
+[TEMP 3,3] hex=40972618 float=4.723400
+[TEMP 3,4] hex=400e48e7 float=2.223200
+[TEMP 3,5] hex=c00c2f83 float=-2.190400
+[TEMP 3,6] hex=c0445878 float=-3.067900
+[TEMP 3,7] hex=3f2c63f0 float=0.673400
+[TEMP 4,0] hex=c04bac72 float=-3.182400
+[TEMP 4,1] hex=00000000 float=0.000000
+[TEMP 4,2] hex=404bac72 float=3.182400
+[TEMP 4,3] hex=00000000 float=0.000000
+[TEMP 4,4] hex=c04bac71 float=-3.182400
+[TEMP 4,5] hex=b4800000 float=-0.000000
+[TEMP 4,6] hex=404bac71 float=3.182400
+[TEMP 4,7] hex=34200000 float=0.000000
+[TEMP 5,0] hex=c013295e float=-2.299400
+[TEMP 5,1] hex=40074f0e float=2.114200
+[TEMP 5,2] hex=3f9e4c30 float=1.236700
+[TEMP 5,3] hex=c0204b5e float=-2.504600
+[TEMP 5,4] hex=3f9e4c2f float=1.236700
+[TEMP 5,5] hex=40074f0f float=2.114200
+[TEMP 5,6] hex=c013295f float=-2.299400
+[TEMP 5,7] hex=3e4d9e92 float=0.200800
+[TEMP 6,0] hex=bfdc60a8 float=-1.721700
+[TEMP 6,1] hex=401bdd96 float=2.435400
+[TEMP 6,2] hex=bfdc60aa float=-1.721700
+[TEMP 6,3] hex=b4800000 float=-0.000000
+[TEMP 6,4] hex=3fdc60a9 float=1.721700
+[TEMP 6,5] hex=c01bdd97 float=-2.435400
+[TEMP 6,6] hex=3fdc60ab float=1.721700
+[TEMP 6,7] hex=b3000000 float=-0.000000
+[TEMP 7,0] hex=bf53c9ee float=-0.827300
+[TEMP 7,1] hex=3fd62195 float=1.672900
+[TEMP 7,2] hex=c00460ab float=-2.068400
+[TEMP 7,3] hex=401617c2 float=2.345200
+[TEMP 7,4] hex=c00460aa float=-2.068400
+[TEMP 7,5] hex=3fd62196 float=1.672900
+[TEMP 7,6] hex=bf53c9ec float=-0.827300
+[TEMP 7,7] hex=3d4d9e88 float=0.050200
+====================================================
+====================================================
+[FINAL OUTPUT IN SRAM] byte 0x00008000 -> word index 8192
+[OUT 0,0] idx=00 hex=421e0aaa float=39.510414
+[OUT 0,1] idx=01 hex=4011ca22 float=2.277962
+[OUT 0,2] idx=02 hex=00000000 float=0.000000
+[OUT 0,3] idx=03 hex=3e73d460 float=0.238115
+[OUT 0,4] idx=04 hex=00000000 float=0.000000
+[OUT 0,5] idx=05 hex=3d916a60 float=0.071004
+[OUT 0,6] idx=06 hex=34800000 float=0.000000
+[OUT 0,7] idx=07 hex=3c916980 float=0.017751
+[OUT 1,0] idx=08 hex=c011ca21 float=-2.277962
+[OUT 1,1] idx=09 hex=c08ffe5c float=-4.499800
+[OUT 1,2] idx=10 hex=41167630 float=9.403854
+[OUT 1,3] idx=11 hex=b8bc0000 float=-0.000090
+[OUT 1,4] idx=12 hex=3fd8384e float=1.689218
+[OUT 1,5] idx=13 hex=38ba4000 float=0.000089
+[OUT 1,6] idx=14 hex=3f04699e float=0.517237
+[OUT 1,7] idx=15 hex=34e00000 float=0.000000
+[OUT 2,0] idx=16 hex=33d2bd3c float=0.000000
+[OUT 2,1] idx=17 hex=c1167631 float=-9.403855
+[OUT 2,2] idx=18 hex=c08ff83b float=-4.499052
+[OUT 2,3] idx=19 hex=40aa757c float=5.326841
+[OUT 2,4] idx=20 hex=b416a162 float=-0.000000
+[OUT 2,5] idx=21 hex=3f87b330 float=1.060156
+[OUT 2,6] idx=22 hex=b243e426 float=-0.000000
+[OUT 2,7] idx=23 hex=3e7f5bd0 float=0.249374
+[OUT 3,0] idx=24 hex=be73d432 float=-0.238114
+[OUT 3,1] idx=25 hex=b8bae000 float=-0.000089
+[OUT 3,2] idx=26 hex=c0aa757c float=-5.326841
+[OUT 3,3] idx=27 hex=c08ffe5c float=-4.499800
+[OUT 3,4] idx=28 hex=405d455f float=3.457359
+[OUT 3,5] idx=29 hex=34000000 float=0.000000
+[OUT 3,6] idx=30 hex=3f283190 float=0.657006
+[OUT 3,7] idx=31 hex=38b9bc00 float=0.000089
+[OUT 4,0] idx=32 hex=b38ed916 float=-0.000000
+[OUT 4,1] idx=33 hex=bfd8384c float=-1.689218
+[OUT 4,2] idx=34 hex=b3ec3127 float=-0.000000
+[OUT 4,3] idx=35 hex=c05d4561 float=-3.457360
+[OUT 4,4] idx=36 hex=c09009b8 float=-4.501186
+[OUT 4,5] idx=37 hex=4013d388 float=2.309786
+[OUT 4,6] idx=38 hex=32f4dd30 float=0.000000
+[OUT 4,7] idx=39 hex=3eac1046 float=0.336062
+[OUT 5,0] idx=40 hex=bd9169d9 float=-0.071003
+[OUT 5,1] idx=41 hex=38bafc00 float=0.000089
+[OUT 5,2] idx=42 hex=bf87b332 float=-1.060156
+[OUT 5,3] idx=43 hex=34080000 float=0.000000
+[OUT 5,4] idx=44 hex=c013d388 float=-2.309786
+[OUT 5,5] idx=45 hex=c08ffe5c float=-4.499800
+[OUT 5,6] idx=46 hex=3fbcb987 float=1.474412
+[OUT 5,7] idx=47 hex=38bacb00 float=0.000089
+[OUT 6,0] idx=48 hex=b40b50b1 float=-0.000000
+[OUT 6,1] idx=49 hex=bf04699f float=-0.517237
+[OUT 6,2] idx=50 hex=3431381e float=0.000000
+[OUT 6,3] idx=51 hex=bf283192 float=-0.657006
+[OUT 6,4] idx=52 hex=33e95e9e float=0.000000
+[OUT 6,5] idx=53 hex=bfbcb982 float=-1.474411
+[OUT 6,6] idx=54 hex=c08ff83a float=-4.499051
+[OUT 6,7] idx=55 hex=3f465e38 float=0.774875
+[OUT 7,0] idx=56 hex=bc9169f8 float=-0.017751
+[OUT 7,1] idx=57 hex=b45e0000 float=-0.000000
+[OUT 7,2] idx=58 hex=be7f5be5 float=-0.249374
+[OUT 7,3] idx=59 hex=38bb2c00 float=0.000089
+[OUT 7,4] idx=60 hex=beac1038 float=-0.336061
+[OUT 7,5] idx=61 hex=38bb8880 float=0.000089
+[OUT 7,6] idx=62 hex=bf465e3a float=-0.774875
+[OUT 7,7] idx=63 hex=c08ffe5c float=-4.499800
+====================================================
+$finish called at time : 313670 ns : File "D:/Kho_Luu_Tru/Project_CV/HWSW/HWSW.srcs/sim_1/new/TBTOP.v" Line 84

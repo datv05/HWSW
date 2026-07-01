@@ -1,0 +1,7 @@
+Running: xsim.dir/TBTOP_behav/xsimk.exe -simmode gui -wdb TBTOP_behav.wdb -simrunnum 0 -socket 56620
+Design successfully loaded
+Design Loading Memory Usage: 17504 KB (Peak: 17504 KB)
+Design Loading CPU Usage: 46 ms
+Simulation completed
+Simulation Memory Usage: 23668 KB (Peak: 23668 KB)
+Simulation CPU Usage: 4984 ms

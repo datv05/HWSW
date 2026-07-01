@@ -1,0 +1,92 @@
+==============================================================
+Vivado(TM) HLS - High-Level Synthesis from C, C++ and SystemC v2019.1 (64-bit)
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+==============================================================
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+WARNING: [HLS 200-40] Cannot find library 'C:/Xilinx/Vivado/2019.1/common/technology/xilinx/Kintex-7/Kintex-7.lib'.
+WARNING: [HLS 200-40] Cannot find library 'xilinx/Kintex-7/Kintex-7'.
+INFO: [HLS 200-10] Setting target device to 'xc7k70t-fbv676-1'
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [SCHED 204-61] Option 'relax_ii_for_timing' is enabled, will increase II to preserve clock frequency constraints.
+WARNING: [HLS 200-40] Skipped source file 'matrix.hex'. Source files must have extensions .c, .C, .cc, .cpp, .c++, .cp, or .cxx.
+INFO: [HLS 200-10] Analyzing design file 'DCTDemo/code.cpp' ... 
+INFO: [HLS 200-111] Finished Linking Time (s): cpu = 00:00:01 ; elapsed = 00:00:04 . Memory (MB): peak = 154.930 ; gain = 63.332
+INFO: [HLS 200-111] Finished Checking Pragmas Time (s): cpu = 00:00:01 ; elapsed = 00:00:04 . Memory (MB): peak = 154.930 ; gain = 63.332
+INFO: [HLS 200-10] Starting code transformations ...
+INFO: [XFORM 203-501] Unrolling loop 'DCT_MAC_1' (DCTDemo/code.cpp:29) in function 'dct(float (*) [8], float (*) [8])': changing partial unrolling into complete unrolling since the unrolling factor (=8) is no less than the loop trip count (=8).
+INFO: [XFORM 203-501] Unrolling loop 'DCT_MAC_2' (DCTDemo/code.cpp:47) in function 'dct(float (*) [8], float (*) [8])': changing partial unrolling into complete unrolling since the unrolling factor (=8) is no less than the loop trip count (=8).
+INFO: [HLS 200-111] Finished Standard Transforms Time (s): cpu = 00:00:01 ; elapsed = 00:00:05 . Memory (MB): peak = 154.930 ; gain = 63.332
+INFO: [HLS 200-10] Checking synthesizability ...
+INFO: [HLS 200-111] Finished Checking Synthesizability Time (s): cpu = 00:00:01 ; elapsed = 00:00:05 . Memory (MB): peak = 154.930 ; gain = 63.332
+INFO: [XFORM 203-502] Unrolling all sub-loops inside loop 'DCT_COL_1' (DCTDemo/code.cpp:24) in function 'dct' for pipelining.
+WARNING: [XFORM 203-503] Ignored partial unroll directive for loop 'DCT_MAC_1' (DCTDemo/code.cpp:29) because its parent loop or function is pipelined.
+INFO: [XFORM 203-502] Unrolling all sub-loops inside loop 'DCT_COL_2' (DCTDemo/code.cpp:42) in function 'dct' for pipelining.
+WARNING: [XFORM 203-503] Ignored partial unroll directive for loop 'DCT_MAC_2' (DCTDemo/code.cpp:47) because its parent loop or function is pipelined.
+INFO: [HLS 200-489] Unrolling loop 'DCT_MAC_1' (DCTDemo/code.cpp:29) in function 'dct' completely with a factor of 8.
+INFO: [HLS 200-489] Unrolling loop 'DCT_MAC_2' (DCTDemo/code.cpp:47) in function 'dct' completely with a factor of 8.
+INFO: [XFORM 203-131] Reshaping array 'C'  in dimension 2 completely.
+INFO: [XFORM 203-131] Reshaping array 'input' (DCTDemo/code.cpp:15) in dimension 1 completely.
+INFO: [XFORM 203-131] Reshaping array 'temp' (DCTDemo/code.cpp:17) in dimension 2 completely.
+INFO: [HLS 200-111] Finished Pre-synthesis Time (s): cpu = 00:00:02 ; elapsed = 00:00:05 . Memory (MB): peak = 155.105 ; gain = 63.508
+INFO: [XFORM 203-541] Flattening a loop nest 'DCT_ROW_1' (DCTDemo/code.cpp:21:6) in function 'dct'.
+INFO: [XFORM 203-541] Flattening a loop nest 'DCT_ROW_2' (DCTDemo/code.cpp:39:6) in function 'dct'.
+INFO: [HLS 200-472] Inferring partial write operation for 'temp' (DCTDemo/code.cpp:33:13)
+INFO: [HLS 200-111] Finished Architecture Synthesis Time (s): cpu = 00:00:02 ; elapsed = 00:00:05 . Memory (MB): peak = 155.105 ; gain = 63.508
+INFO: [HLS 200-10] Starting hardware synthesis ...
+INFO: [HLS 200-10] Synthesizing 'dct' ...
+WARNING: [SYN 201-107] Renaming port name 'dct/input' to 'dct/input_r' to avoid the conflict with HDL keywords or other object names.
+WARNING: [SYN 201-107] Renaming port name 'dct/output' to 'dct/output_r' to avoid the conflict with HDL keywords or other object names.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'dct' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'DCT_ROW_1_DCT_COL_1'.
+INFO: [SCHED 204-61] Pipelining result : Target II = 1, Final II = 1, Depth = 38.
+INFO: [SCHED 204-61] Pipelining loop 'DCT_ROW_2_DCT_COL_2'.
+INFO: [SCHED 204-61] Pipelining result : Target II = 1, Final II = 1, Depth = 38.
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111]  Elapsed time: 5.338 seconds; current allocated memory: 94.967 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111]  Elapsed time: 0.112 seconds; current allocated memory: 95.778 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'dct' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-500] Setting interface mode on port 'dct/input_r' to 'ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'dct/output_r' to 'ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on function 'dct' to 'ap_ctrl_hs'.
+INFO: [SYN 201-210] Renamed object name 'dct_fadd_32ns_32ns_32_4_full_dsp_1' to 'dct_fadd_32ns_32nbkb' due to the length limit 20
+INFO: [SYN 201-210] Renamed object name 'dct_fmul_32ns_32ns_32_3_max_dsp_1' to 'dct_fmul_32ns_32ncud' due to the length limit 20
+INFO: [RTGEN 206-104] Estimated max fanout for 'dct' is 5964 from HDL expression: (1'b0 == ap_block_pp0_stage0_11001)
+INFO: [RTGEN 206-100] Generating core module 'dct_fadd_32ns_32nbkb': 8 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'dct_fmul_32ns_32ncud': 8 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'dct'.
+INFO: [HLS 200-111]  Elapsed time: 0.288 seconds; current allocated memory: 98.395 MB.
+INFO: [RTMG 210-279] Implementing memory 'dct_C_rom' using auto ROMs.
+INFO: [RTMG 210-278] Implementing memory 'dct_temp_ram (RAM)' using block RAMs.
+INFO: [HLS 200-111] Finished generating all RTL models Time (s): cpu = 00:00:03 ; elapsed = 00:00:07 . Memory (MB): peak = 160.367 ; gain = 68.770
+INFO: [VHDL 208-304] Generating VHDL RTL for dct.
+INFO: [VLOG 209-307] Generating Verilog RTL for dct.
+INFO: [HLS 200-112] Total elapsed time: 7.109 seconds; peak allocated memory: 98.395 MB.
+==============================================================
+Vivado(TM) HLS - High-Level Synthesis from C, C++ and SystemC v2019.1 (64-bit)
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+==============================================================
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+WARNING: [HLS 200-40] Cannot find library 'C:/Xilinx/Vivado/2019.1/common/technology/xilinx/Kintex-7/Kintex-7.lib'.
+WARNING: [HLS 200-40] Cannot find library 'xilinx/Kintex-7/Kintex-7'.
+INFO: [HLS 200-10] Setting target device to 'xc7k70t-fbv676-1'
+INFO: [COSIM 212-47] Using XSIM for RTL simulation.
+INFO: [COSIM 212-14] Instrumenting C test bench ...
+INFO: [COSIM 212-302] Starting C TB testing ... 
+INFO: [COSIM 212-333] Generating C post check test bench ...
+INFO: [COSIM 212-12] Generating RTL test bench ...
+INFO: [COSIM 212-1] *** C/RTL co-simulation file generation completed. ***
+INFO: [COSIM 212-323] Starting verilog simulation. 
+INFO: [COSIM 212-15] Starting XSIM ...
+INFO: [COSIM 212-316] Starting C post checking ...
+INFO: [COSIM 212-1000] *** C/RTL co-simulation finished: PASS ***
+INFO: [COSIM 212-211] II is measurable only when transaction number is greater than 1 in RTL simulation. Otherwise, they will be marked as all NA. If user wants to calculate them, please make sure there are at least 2 transactions in RTL simulation.

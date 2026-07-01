@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<autopilotfilemapping:AutoPilotFileMapping xmlns:autopilotfilemapping="www.autoesl.com/autopilotfilemapping">
+  <source>
+    <originFiles name="code.cpp" path="C:\Users\hjkjk\OneDrive\Desktop\DCTDemo\code.cpp"/>
+    <originFiles name="dct.h" path="C:\Users\hjkjk\OneDrive\Desktop\DCTDemo\dct.h"/>
+    <originFiles name="matrix.hex" path="C:\Users\hjkjk\OneDrive\Desktop\DCTDemo\matrix.hex"/>
+  </source>
+  <testbench>
+    <originFiles name="TB.cpp" path="C:\Users\hjkjk\OneDrive\Desktop\DCTDemo\TB.cpp"/>
+  </testbench>
+</autopilotfilemapping:AutoPilotFileMapping>

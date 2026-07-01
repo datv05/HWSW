@@ -1,0 +1,349 @@
+<profile>
+
+<section name = "Vivado HLS Report for 'dct'" level="0">
+<item name = "Date">Mon Jun 29 16:56:01 2026
+</item>
+<item name = "Version">2019.1 (Build 2552052 on Fri May 24 15:28:33 MDT 2019)</item>
+<item name = "Project">DCTDemo</item>
+<item name = "Solution">solution4</item>
+<item name = "Product family">kintex7</item>
+<item name = "Target device">xc7k70t-fbv676-1</item>
+</section>
+
+<section name = "Performance Estimates" level="0">
+<item name = "Timing (ns)">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="4">Clock, Target, Estimated, Uncertainty</keys>
+<column name="ap_clk">10.00, 8.286, 1.25</column>
+</table>
+</item>
+</section>
+</item>
+<item name = "Latency (clock cycles)">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="6">, min, max, min, max, Type</keys>
+<column name="">204, 204, 204, 204, none</column>
+</table>
+</item>
+<item name = "Detail">
+<section name = "" level="1">
+<item name = "Instance"><table name="" hasTotal="0">
+<keys size="7">Instance, Module, min, max, min, max, Type</keys>
+</table>
+</item>
+<item name = "Loop"><table name="" hasTotal="0">
+<keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
+<column name="- DCT_ROW_1_DCT_COL_1">100, 100, 38, 1, 1, 64, yes</column>
+<column name="- DCT_ROW_2_DCT_COL_2">100, 100, 38, 1, 1, 64, yes</column>
+</table>
+</item>
+</section>
+</item>
+</section>
+</item>
+</section>
+
+<section name = "Utilization Estimates" level="0">
+<item name = "Summary"><table name="" hasTotal="1">
+<keys size="6">Name, BRAM_18K, DSP48E, FF, LUT, URAM</keys>
+<column name="DSP">-, -, -, -, -</column>
+<column name="Expression">-, -, 0, 3948, -</column>
+<column name="FIFO">-, -, -, -, -</column>
+<column name="Instance">-, 40, 2840, 2816, -</column>
+<column name="Memory">16, -, 0, 0, 0</column>
+<column name="Multiplexer">-, -, -, 525, -</column>
+<column name="Register">0, -, 2276, 608, -</column>
+<specialColumn name="Available">270, 240, 82000, 41000, 0</specialColumn>
+<specialColumn name="Utilization (%)">5, 16, 6, 19, 0</specialColumn>
+</table>
+</item>
+<item name = "Detail">
+<section name = "" level="1">
+<item name = "Instance"><table name="" hasTotal="1">
+<keys size="7">Instance, Module, BRAM_18K, DSP48E, FF, LUT, URAM</keys>
+<column name="dct_fadd_32ns_32nbkb_U1">dct_fadd_32ns_32nbkb, 0, 2, 227, 214, 0</column>
+<column name="dct_fadd_32ns_32nbkb_U2">dct_fadd_32ns_32nbkb, 0, 2, 227, 214, 0</column>
+<column name="dct_fadd_32ns_32nbkb_U3">dct_fadd_32ns_32nbkb, 0, 2, 227, 214, 0</column>
+<column name="dct_fadd_32ns_32nbkb_U4">dct_fadd_32ns_32nbkb, 0, 2, 227, 214, 0</column>
+<column name="dct_fadd_32ns_32nbkb_U5">dct_fadd_32ns_32nbkb, 0, 2, 227, 214, 0</column>
+<column name="dct_fadd_32ns_32nbkb_U6">dct_fadd_32ns_32nbkb, 0, 2, 227, 214, 0</column>
+<column name="dct_fadd_32ns_32nbkb_U7">dct_fadd_32ns_32nbkb, 0, 2, 227, 214, 0</column>
+<column name="dct_fadd_32ns_32nbkb_U8">dct_fadd_32ns_32nbkb, 0, 2, 227, 214, 0</column>
+<column name="dct_fmul_32ns_32ncud_U9">dct_fmul_32ns_32ncud, 0, 3, 128, 138, 0</column>
+<column name="dct_fmul_32ns_32ncud_U10">dct_fmul_32ns_32ncud, 0, 3, 128, 138, 0</column>
+<column name="dct_fmul_32ns_32ncud_U11">dct_fmul_32ns_32ncud, 0, 3, 128, 138, 0</column>
+<column name="dct_fmul_32ns_32ncud_U12">dct_fmul_32ns_32ncud, 0, 3, 128, 138, 0</column>
+<column name="dct_fmul_32ns_32ncud_U13">dct_fmul_32ns_32ncud, 0, 3, 128, 138, 0</column>
+<column name="dct_fmul_32ns_32ncud_U14">dct_fmul_32ns_32ncud, 0, 3, 128, 138, 0</column>
+<column name="dct_fmul_32ns_32ncud_U15">dct_fmul_32ns_32ncud, 0, 3, 128, 138, 0</column>
+<column name="dct_fmul_32ns_32ncud_U16">dct_fmul_32ns_32ncud, 0, 3, 128, 138, 0</column>
+</table>
+</item>
+<item name = "DSP48E"><table name="" hasTotal="0">
+<keys size="3">Instance, Module, Expression</keys>
+</table>
+</item>
+<item name = "Memory"><table name="" hasTotal="1">
+<keys size="10">Memory, Module, BRAM_18K, FF, LUT, URAM, Words, Bits, Banks, W*Bits*Banks</keys>
+<column name="C_U">dct_C, 8, 0, 0, 0, 8, 256, 1, 2048</column>
+<column name="temp_U">dct_temp, 8, 0, 0, 0, 8, 256, 1, 2048</column>
+</table>
+</item>
+<item name = "FIFO"><table name="" hasTotal="1">
+<keys size="8">Name, BRAM_18K, FF, LUT, URAM, Depth, Bits, Size:D*B</keys>
+</table>
+</item>
+<item name = "Expression"><table name="" hasTotal="1">
+<keys size="7">Variable Name, Operation, DSP48E, FF, LUT, Bitwidth P0, Bitwidth P1</keys>
+<column name="add_ln20_fu_498_p2">+, 0, 0, 15, 7, 1</column>
+<column name="add_ln38_fu_857_p2">+, 0, 0, 15, 7, 1</column>
+<column name="add_ln51_fu_1070_p2">+, 0, 0, 15, 8, 8</column>
+<column name="i_1_fu_863_p2">+, 0, 0, 13, 1, 4</column>
+<column name="i_fu_504_p2">+, 0, 0, 13, 1, 4</column>
+<column name="j_1_fu_901_p2">+, 0, 0, 13, 1, 4</column>
+<column name="j_fu_546_p2">+, 0, 0, 13, 1, 4</column>
+<column name="and_ln33_fu_820_p2">and, 0, 0, 256, 256, 256</column>
+<column name="temp_d0">and, 0, 0, 256, 256, 256</column>
+<column name="icmp_ln20_fu_492_p2">icmp, 0, 0, 11, 7, 8</column>
+<column name="icmp_ln23_fu_510_p2">icmp, 0, 0, 11, 4, 5</column>
+<column name="icmp_ln33_fu_718_p2">icmp, 0, 0, 11, 8, 8</column>
+<column name="icmp_ln38_fu_851_p2">icmp, 0, 0, 11, 7, 8</column>
+<column name="icmp_ln41_fu_869_p2">icmp, 0, 0, 11, 4, 5</column>
+<column name="lshr_ln33_fu_814_p2">lshr, 0, 0, 950, 2, 256</column>
+<column name="empty_8_fu_712_p2">or, 0, 0, 8, 8, 5</column>
+<column name="select_ln30_2_fu_524_p3">select, 0, 0, 4, 1, 4</column>
+<column name="select_ln30_fu_516_p3">select, 0, 0, 4, 1, 1</column>
+<column name="select_ln33_1_fu_750_p3">select, 0, 0, 9, 1, 9</column>
+<column name="select_ln33_2_fu_758_p3">select, 0, 0, 9, 1, 9</column>
+<column name="select_ln33_3_fu_800_p3">select, 0, 0, 256, 1, 256</column>
+<column name="select_ln33_fu_742_p3">select, 0, 0, 9, 1, 9</column>
+<column name="select_ln48_1_fu_883_p3">select, 0, 0, 4, 1, 4</column>
+<column name="select_ln48_fu_875_p3">select, 0, 0, 4, 1, 1</column>
+<column name="shl_ln33_1_fu_808_p2">shl, 0, 0, 950, 2, 256</column>
+<column name="shl_ln33_2_fu_844_p2">shl, 0, 0, 85, 4, 32</column>
+<column name="shl_ln33_fu_784_p2">shl, 0, 0, 950, 256, 256</column>
+<column name="ap_enable_pp0">xor, 0, 0, 6, 1, 2</column>
+<column name="ap_enable_pp1">xor, 0, 0, 6, 1, 2</column>
+<column name="ap_enable_reg_pp0_iter1">xor, 0, 0, 6, 2, 1</column>
+<column name="ap_enable_reg_pp1_iter1">xor, 0, 0, 6, 2, 1</column>
+<column name="xor_ln33_1_fu_766_p2">xor, 0, 0, 9, 9, 8</column>
+<column name="xor_ln33_fu_736_p2">xor, 0, 0, 9, 9, 8</column>
+</table>
+</item>
+<item name = "Multiplexer"><table name="" hasTotal="1">
+<keys size="5">Name, LUT, Input Size, Bits, Total Bits</keys>
+<column name="C_address0">15, 3, 3, 9</column>
+<column name="ap_NS_fsm">33, 6, 1, 6</column>
+<column name="ap_enable_reg_pp0_iter1">9, 2, 1, 2</column>
+<column name="ap_enable_reg_pp0_iter37">9, 2, 1, 2</column>
+<column name="ap_enable_reg_pp1_iter1">9, 2, 1, 2</column>
+<column name="ap_enable_reg_pp1_iter37">9, 2, 1, 2</column>
+<column name="ap_phi_mux_i1_0_phi_fu_231_p4">9, 2, 4, 8</column>
+<column name="ap_phi_mux_i_0_phi_fu_198_p4">9, 2, 4, 8</column>
+<column name="grp_fu_254_p1">15, 3, 32, 96</column>
+<column name="grp_fu_258_p1">15, 3, 32, 96</column>
+<column name="grp_fu_262_p1">15, 3, 32, 96</column>
+<column name="grp_fu_266_p1">15, 3, 32, 96</column>
+<column name="grp_fu_270_p1">15, 3, 32, 96</column>
+<column name="grp_fu_274_p1">15, 3, 32, 96</column>
+<column name="grp_fu_278_p1">15, 3, 32, 96</column>
+<column name="grp_fu_282_p0">15, 3, 32, 96</column>
+<column name="grp_fu_282_p1">15, 3, 32, 96</column>
+<column name="grp_fu_286_p0">15, 3, 32, 96</column>
+<column name="grp_fu_286_p1">15, 3, 32, 96</column>
+<column name="grp_fu_290_p0">15, 3, 32, 96</column>
+<column name="grp_fu_290_p1">15, 3, 32, 96</column>
+<column name="grp_fu_294_p0">15, 3, 32, 96</column>
+<column name="grp_fu_294_p1">15, 3, 32, 96</column>
+<column name="grp_fu_298_p0">15, 3, 32, 96</column>
+<column name="grp_fu_298_p1">15, 3, 32, 96</column>
+<column name="grp_fu_302_p0">15, 3, 32, 96</column>
+<column name="grp_fu_302_p1">15, 3, 32, 96</column>
+<column name="grp_fu_306_p0">15, 3, 32, 96</column>
+<column name="grp_fu_306_p1">15, 3, 32, 96</column>
+<column name="grp_fu_310_p0">15, 3, 32, 96</column>
+<column name="grp_fu_310_p1">15, 3, 32, 96</column>
+<column name="i1_0_reg_227">9, 2, 4, 8</column>
+<column name="i_0_reg_194">9, 2, 4, 8</column>
+<column name="indvar_flatten15_reg_216">9, 2, 7, 14</column>
+<column name="indvar_flatten_reg_183">9, 2, 7, 14</column>
+<column name="j2_0_reg_238">9, 2, 4, 8</column>
+<column name="j_0_reg_205">9, 2, 4, 8</column>
+<column name="temp_address0">15, 3, 3, 9</column>
+<column name="temp_we0">9, 2, 32, 64</column>
+</table>
+</item>
+<item name = "Register"><table name="" hasTotal="1">
+<keys size="5">Name, FF, LUT, Bits, Const Bits</keys>
+<column name="ap_CS_fsm">5, 0, 5, 0</column>
+<column name="ap_enable_reg_pp0_iter0">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter1">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter10">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter11">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter12">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter13">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter14">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter15">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter16">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter17">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter18">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter19">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter2">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter20">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter21">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter22">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter23">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter24">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter25">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter26">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter27">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter28">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter29">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter3">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter30">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter31">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter32">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter33">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter34">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter35">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter36">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter37">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter4">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter5">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter6">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter7">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter8">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter9">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp1_iter0">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp1_iter1">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp1_iter10">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp1_iter11">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp1_iter12">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp1_iter13">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp1_iter14">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp1_iter15">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp1_iter16">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp1_iter17">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp1_iter18">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp1_iter19">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp1_iter2">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp1_iter20">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp1_iter21">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp1_iter22">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp1_iter23">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp1_iter24">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp1_iter25">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp1_iter26">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp1_iter27">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp1_iter28">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp1_iter29">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp1_iter3">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp1_iter30">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp1_iter31">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp1_iter32">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp1_iter33">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp1_iter34">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp1_iter35">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp1_iter36">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp1_iter37">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp1_iter4">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp1_iter5">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp1_iter6">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp1_iter7">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp1_iter8">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp1_iter9">1, 0, 1, 0</column>
+<column name="i1_0_reg_227">4, 0, 4, 0</column>
+<column name="i_0_reg_194">4, 0, 4, 0</column>
+<column name="icmp_ln20_reg_1081">1, 0, 1, 0</column>
+<column name="icmp_ln38_reg_1246">1, 0, 1, 0</column>
+<column name="indvar_flatten15_reg_216">7, 0, 7, 0</column>
+<column name="indvar_flatten_reg_183">7, 0, 7, 0</column>
+<column name="j2_0_reg_238">4, 0, 4, 0</column>
+<column name="j_0_reg_205">4, 0, 4, 0</column>
+<column name="reg_384">32, 0, 32, 0</column>
+<column name="reg_388">32, 0, 32, 0</column>
+<column name="reg_392">32, 0, 32, 0</column>
+<column name="reg_396">32, 0, 32, 0</column>
+<column name="reg_400">32, 0, 32, 0</column>
+<column name="reg_404">32, 0, 32, 0</column>
+<column name="reg_408">32, 0, 32, 0</column>
+<column name="reg_412">32, 0, 32, 0</column>
+<column name="reg_417">32, 0, 32, 0</column>
+<column name="reg_422">32, 0, 32, 0</column>
+<column name="reg_427">32, 0, 32, 0</column>
+<column name="reg_432">32, 0, 32, 0</column>
+<column name="reg_437">32, 0, 32, 0</column>
+<column name="reg_442">32, 0, 32, 0</column>
+<column name="reg_447">32, 0, 32, 0</column>
+<column name="reg_452">32, 0, 32, 0</column>
+<column name="reg_457">32, 0, 32, 0</column>
+<column name="reg_462">32, 0, 32, 0</column>
+<column name="reg_467">32, 0, 32, 0</column>
+<column name="reg_472">32, 0, 32, 0</column>
+<column name="reg_477">32, 0, 32, 0</column>
+<column name="reg_482">32, 0, 32, 0</column>
+<column name="reg_487">32, 0, 32, 0</column>
+<column name="select_ln30_2_reg_1090">4, 0, 4, 0</column>
+<column name="select_ln48_1_reg_1260">4, 0, 4, 0</column>
+<column name="select_ln48_reg_1255">4, 0, 4, 0</column>
+<column name="tmp_11_reg_1136">32, 0, 32, 0</column>
+<column name="tmp_13_reg_1141">32, 0, 32, 0</column>
+<column name="tmp_15_reg_1146">32, 0, 32, 0</column>
+<column name="tmp_17_reg_1151">32, 0, 32, 0</column>
+<column name="tmp_19_reg_1156">32, 0, 32, 0</column>
+<column name="tmp_21_reg_1161">32, 0, 32, 0</column>
+<column name="tmp_26_reg_1291">32, 0, 32, 0</column>
+<column name="tmp_28_reg_1296">32, 0, 32, 0</column>
+<column name="tmp_30_reg_1301">32, 0, 32, 0</column>
+<column name="tmp_32_reg_1306">32, 0, 32, 0</column>
+<column name="tmp_34_reg_1311">32, 0, 32, 0</column>
+<column name="tmp_36_reg_1316">32, 0, 32, 0</column>
+<column name="tmp_38_reg_1321">32, 0, 32, 0</column>
+<column name="tmp_9_reg_1131">32, 0, 32, 0</column>
+<column name="trunc_ln30_1_reg_1126">32, 0, 32, 0</column>
+<column name="trunc_ln30_reg_1121">32, 0, 32, 0</column>
+<column name="trunc_ln33_reg_1110">3, 0, 3, 0</column>
+<column name="trunc_ln48_1_reg_1286">32, 0, 32, 0</column>
+<column name="trunc_ln48_reg_1281">32, 0, 32, 0</column>
+<column name="zext_ln30_reg_1095">4, 0, 64, 60</column>
+<column name="icmp_ln20_reg_1081">64, 64, 1, 0</column>
+<column name="icmp_ln38_reg_1246">64, 64, 1, 0</column>
+<column name="reg_417">64, 32, 32, 0</column>
+<column name="reg_422">64, 32, 32, 0</column>
+<column name="reg_427">64, 32, 32, 0</column>
+<column name="reg_432">64, 32, 32, 0</column>
+<column name="reg_437">64, 32, 32, 0</column>
+<column name="reg_442">64, 32, 32, 0</column>
+<column name="reg_447">64, 32, 32, 0</column>
+<column name="select_ln48_1_reg_1260">64, 64, 4, 0</column>
+<column name="select_ln48_reg_1255">64, 64, 4, 0</column>
+<column name="trunc_ln33_reg_1110">64, 64, 3, 0</column>
+<column name="zext_ln30_reg_1095">64, 64, 64, 60</column>
+</table>
+</item>
+</section>
+</item>
+</section>
+
+<section name = "Interface" level="0">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="6">RTL Ports, Dir, Bits, Protocol, Source Object, C Type</keys>
+<column name="ap_clk">in, 1, ap_ctrl_hs, dct, return value</column>
+<column name="ap_rst">in, 1, ap_ctrl_hs, dct, return value</column>
+<column name="ap_start">in, 1, ap_ctrl_hs, dct, return value</column>
+<column name="ap_done">out, 1, ap_ctrl_hs, dct, return value</column>
+<column name="ap_idle">out, 1, ap_ctrl_hs, dct, return value</column>
+<column name="ap_ready">out, 1, ap_ctrl_hs, dct, return value</column>
+<column name="input_r_address0">out, 3, ap_memory, input_r, array</column>
+<column name="input_r_ce0">out, 1, ap_memory, input_r, array</column>
+<column name="input_r_q0">in, 256, ap_memory, input_r, array</column>
+<column name="output_r_address0">out, 6, ap_memory, output_r, array</column>
+<column name="output_r_ce0">out, 1, ap_memory, output_r, array</column>
+<column name="output_r_we0">out, 1, ap_memory, output_r, array</column>
+<column name="output_r_d0">out, 32, ap_memory, output_r, array</column>
+</table>
+</item>
+</section>
+</profile>
